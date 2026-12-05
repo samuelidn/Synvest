@@ -32,4 +32,4 @@ Durante o desenvolvimento deste projeto, contei com o auxílio de inteligência 
 1. Clone ou baixe este repositório.
 2. Certifique-se de que os arquivos CSS compilados do Tailwind (`css/style.css`) e o script de tema (`js/theme.js`) estejam nos respectivos diretórios.
 3. Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
-4. Ou se preferir, pelo link: 
+4. Ou se preferir, pelo link: [Visualizar Dashboard Synvest](https://samuelidn.github.io/Synvest/)
